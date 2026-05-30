@@ -1,0 +1,165 @@
+* {
+margin: 0px;
+padding: 0px;
+
+}
+
+header {
+
+    margin-top: 33px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#logo {
+    width: 33px;
+    height:42px;
+    margin-left: 50px;
+    
+}
+
+div > h1 {
+    display: inline-block;
+    font-weight: 400;
+    font-size: 16px;
+    margin-right: 50px;
+    color: rgba(99, 96, 96, 1);
+    font-family: sans-serif;
+}
+
+
+#pic {
+  width: 1350px;
+  height: 700px;
+  margin-top: 31px;
+  position: relative;
+
+}
+
+
+#text-1 {
+
+    width: 625px;
+    height: 91px;
+    font-weight: 700;
+    font-size: 79px;
+    color: rgba(255, 255, 255, 1);
+    font-family: sans-serif;
+
+
+}
+
+
+#text-2 {
+
+    width: 333px;
+    height: 22px;
+    font-weight: 400;
+    font-size: 19px;
+    color: rgba(255, 255, 255, 1);
+    font-family: sans-serif;
+    position: absolute;
+    left: 170px;
+    top: 100px;
+}
+
+#pic-text {
+
+  position: absolute;
+  bottom: 150px;
+  left: 320px;
+
+}
+
+
+
+#parent {
+    margin:100px;
+    display: flex;
+   
+}
+
+h3 {
+
+    width: 89px;
+    height: 20px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgba(99, 96, 96, 1);
+}
+
+
+h2 {
+
+    width: 214px;
+    height: 32px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    color: rgba(1, 1, 1, 1);
+    margin-top: 9px;
+}
+
+
+.text {
+
+    width: 235px;
+    height: 115px;
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(99, 96, 96, 1);
+    margin-top: 9px;
+    font-family: sans-serif;
+}
+
+
+.images {
+
+    width: 286px;
+    height: 196px;
+}
+
+#cont-1 { 
+    position: relative;
+    top: 30px;
+    right: 30px;
+
+
+ }
+
+
+
+#cont-2 {
+
+
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    flex-direction: row;
+   justify-items: center;
+    
+
+
+}
+
+
+.title {
+
+    width: 259px;
+    height: 22px;
+    font-weight: 400;
+    font-size: 19px;
+    color: rgba(52, 50, 50, 1);
+    font-family: sans-serif;
+    margin-top: 23px;
+}
+
+
+.card {
+
+    margin-top: 56px;
+   
+
+}
